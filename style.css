@@ -23,4 +23,13 @@ h1{margin:8px 0 6px;font-size:clamp(20px,5vw,28px);letter-spacing:4px;color:#f2e
 .home{margin-top:18px}
 .home-btn{border-color:#b81c1c;background:#0a0a0b}
 .foot{margin-top:auto;padding-top:32px;text-align:center;font-size:10px;letter-spacing:2px;opacity:.5}
+
+/* Discreet fixed right-edge comms tab */
+.side-tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:10;display:flex;align-items:center;gap:0;background:#000;border:1px solid #7a0f0f;border-right:none;border-radius:6px 0 0 6px;padding:8px 6px;color:#7a0f0f;text-decoration:none;opacity:.35;transition:opacity .25s,box-shadow .25s,border-color .25s,padding .25s}
+.side-icon{display:block;width:10px;height:10px;border:1px solid #7a0f0f;transform:rotate(45deg);flex:0 0 auto}
+.side-text{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;font-size:11px;letter-spacing:3px;color:#f2e6e6;transition:max-width .3s ease,margin .3s ease}
+.side-tab:hover,.side-tab:focus-visible{opacity:1;border-color:#b81c1c;box-shadow:0 0 14px rgba(184,28,28,.55);outline:none;padding:8px 12px 8px 10px}
+.side-tab:hover .side-icon,.side-tab:focus-visible .side-icon{background:#7a0f0f;border-color:#b81c1c}
+.side-tab:hover .side-text,.side-tab:focus-visible .side-text{max-width:200px;margin-left:10px;color:#ff4d4d;text-shadow:0 0 8px rgba(184,28,28,.7)}
+
 @media (prefers-reduced-motion:reduce){.scan::after,.btn::before{animation:none;transition:none}}
